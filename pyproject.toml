@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-music"
+version = "1.0.0"
+description = "A plugin for llm that generates and plays playlists in Apple Music"
+authors = [
+    { name = "Grigoris Ntousakis", email = "greco1996@gmail.com" }
+]
+dependencies = [
+    "click",
+    "llm"
+]
+
+# The 'llm' entry-point tells the 'llm' CLI where to find your plugin code.
+[project.entry-points."llm"]
+music = "llm_music"
+
+[project.optional-dependencies]
+test = ["pytest"]
