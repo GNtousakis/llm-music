@@ -1,3 +1,5 @@
+
+
 # llm-music
 
 [LLM](https://llm.datasette.io/) plugin for generating and playing playlists in Apple Music using AI.
@@ -27,7 +29,7 @@ llm install llm-music
 Or install from source:
 
 ```bash
-git clone https://github.com/yourusername/llm-music.git
+git clone https://github.com/GNtousakis/llm-music.git
 cd llm-music
 pip install -e .
 ```
